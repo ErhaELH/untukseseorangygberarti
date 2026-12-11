@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#211b3b">
+  <title>Happy 23rd Birthday, Fifi!</title>
+
+  <style>
+    :root {
+      --ink: #302744;
+      --muted: #746b82;
+      --plum: #55436f;
+      --lavender: #e9e0f3;
+      --cream: #fffaf2;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 24px;
+      display: grid;
+      place-items: center;
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      background:
+        radial-gradient(circle at 12% 15%, #f7e7ed 0 8%, transparent 25%),
+        radial-gradient(circle at 90% 85%, #e4d9f0 0 10%, transparent 28%),
+        linear-gradient(135deg, #f7f1eb, #eee8f5);
+    }
+
+    .card {
+      width: min(100%, 760px);
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+      padding: clamp(28px, 7vw, 66px) clamp(20px, 6vw, 58px);
+      border: 1px solid rgba(85,67,111,.14);
+      border-radius: 28px;
+      background: rgba(255,250,242,.94);
+      box-shadow: 0 22px 70px rgba(48,39,68,.12);
+    }
+
+    .cat {
+      font-family: system-ui, sans-serif;
+      font-size: 42px;
+      margin-bottom: 12px;
+      animation: float 3s ease-in-out infinite;
+    }
+
+    .eyebrow {
+      color: var(--plum);
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      font: 600 11px/1.5 system-ui, sans-serif;
+    }
+
+    h1 {
+      margin: 14px 0 8px;
+      font-size: clamp(36px, 8vw, 64px);
+      line-height: 1.05;
+      font-weight: 500;
+      color: var(--plum);
+    }
+
+    .subtitle {
+      margin: 0 0 28px;
+      color: var(--muted);
+      font: 14px system-ui, sans-serif;
+      letter-spacing: .08em;
+    }
+
+    .rule {
+      width: 64px;
+      height: 1px;
+      margin: 24px auto;
+      background: #c9b8d8;
+    }
+
+    .message {
+      max-width: 540px;
+      margin: 0 auto;
+      color: #51485f;
+      font: 16px/1.9 system-ui, sans-serif;
+    }
+
+    .message strong {
+      color: var(--plum);
+      font-weight: 650;
+    }
+
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      min-height: 46px;
+      margin: 26px 6px 0;
+      padding: 0 20px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--plum);
+      color: white;
+      font: 600 13px system-ui, sans-serif;
+      cursor: pointer;
+      transition: transform .2s, background .2s;
+    }
+
+    .button:hover {
+      transform: translateY(-2px);
+      background: #403253;
+    }
+
+    .button.secondary {
+      color: var(--plum);
+      background: var(--lavender);
+    }
+
+    .button:focus-visible {
+      outline: 3px solid #b49bc9;
+      outline-offset: 3px;
+    }
+
+    .song-note {
+      margin: 13px auto 0;
+      max-width: 430px;
+      color: var(--muted);
+      font: 12px/1.6 system-ui, sans-serif;
+    }
+
+    .footer {
+      margin-top: 35px;
+      color: #92889b;
+      font: 11px system-ui, sans-serif;
+      letter-spacing: .12em;
+    }
+
+    .sparkle {
+      position: absolute;
+      color: #b49bc9;
+      font: 20px system-ui, sans-serif;
+      opacity: .7;
+      pointer-events: none;
+    }
+
+    .s1 { top: 28px; left: 30px; }
+    .s2 { top: 70px; right: 34px; font-size: 14px; }
+    .s3 { bottom: 34px; left: 38px; font-size: 14px; }
+
+    #notePopup {
+      max-width: 480px;
+      margin: 18px auto 0;
+      padding: 18px 20px;
+      border-radius: 16px;
+      background: #f1eaf7;
+      color: #51485f;
+      font: 14px/1.8 system-ui, sans-serif;
+    }
+
+    [hidden] { display: none !important; }
+
+    @keyframes float {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-7px); }
+    }
+
+    @media (max-width: 480px) {
+      body { padding: 14px; }
+      .card { border-radius: 22px; }
+      .message { font-size: 14px; }
+      .button {
+        width: min(100%, 250px);
+        margin-left: 0;
+        margin-right: 0;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cat { animation: none; }
+      .button { transition: none; }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="card">
+    <span class="sparkle s1">✦</span>
+    <span class="sparkle s2">✧</span>
+    <span class="sparkle s3">✦</span>
+
+    <div class="cat" aria-label="kucing">🐈</div>
+    <div class="eyebrow">A little page made for you</div>
+    <h1>Happy 23rd<br>Birthday, Fifi!</h1>
+    <p class="subtitle">12 December · A special day for you</p>
+
+    <div class="rule"></div>
+
+    <p class="message">
+      Selamat ulang tahun yang ke-23, Fifi. 🌷<br>
+      Semoga di usia yang baru ini, kamu selalu diberi
+      <strong>kesehatan, ketenangan, dan kebahagiaan</strong>.
+      Semoga hal-hal baik datang satu per satu, urusanmu dimudahkan,
+      dan semua harapan yang sedang kamu usahakan bisa tercapai.
+      <br><br>
+      Terima kasih sudah menjadi bagian dari cerita yang pernah ada.
+      Jaga kesehatan dan tetap jadi dirimu sendiri, ya.
+      <br><br>
+      <strong>Wishing you a lovely year ahead.</strong>
+    </p>
+
+    <div>
+      <button class="button" type="button" id="noteButton">
+        A little note
+      </button>
+      <button class="button secondary" type="button" id="musicButton">
+        ▶️ Play
+      </button>
+    </div>
+
+    <p class="song-note" id="songStatus" aria-live="polite">
+      Klik Play untuk mendengarkan lagu.
+    </p>
+
+    <audio id="birthdaySong" preload="none">
+      <source src="./supernatural_bbygril.mp3" type="audio/mpeg">
+      Browser tidak dapat memutar audio.
+    </audio>
+
+    <div id="notePopup" role="status" aria-live="polite" hidden>
+      Semoga hari ini membawa banyak alasan untuk tersenyum.
+      Selamat ulang tahun, Fifi! 🐈
+    </div>
+
+    <p class="footer">MADE WITH CARE · FOR FIFI</p>
+  </main>
+
+  <script>
+    const song = document.getElementById("birthdaySong");
+    const musicButton = document.getElementById("musicButton");
+    const songStatus = document.getElementById("songStatus");
+    const noteButton = document.getElementById("noteButton");
+    const notePopup = document.getElementById("notePopup");
+
+    noteButton.addEventListener("click", () => {
+      notePopup.hidden = !notePopup.hidden;
+      noteButton.textContent = notePopup.hidden
+        ? "A little note"
+        : "Tutup pesan";
+    });
+
+    musicButton.addEventListener("click", async () => {
+      if (song.paused) {
+        try {
+          await song.play();
+          musicButton.textContent = "Ⅱ Pause";
+          songStatus.textContent = "Now playing · Supernatural – BBYGIRL";
+        } catch (error) {
+          songStatus.textContent =
+            "Lagu gagal diputar. Pastikan file MP3 ada satu folder dengan index.html.";
+        }
+      } else {
+        song.pause();
+        musicButton.textContent = "▶️ Play";
+        songStatus.textContent = "Music paused";
+      }
+    });
+
+    song.addEventListener("ended", () => {
+      musicButton.textContent = "▶️ Play";
+      songStatus.textContent = "Lagu selesai diputar.";
+    });
+
+    song.addEventListener("error", () => {
+      songStatus.textContent =
+        "File MP3 tidak ditemukan atau formatnya tidak didukung.";
+    });
+  </script>
+</body>
+</html>
